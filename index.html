@@ -3,172 +3,188 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sandra de Oliveira Costa | Advogada em Caetité/BA, Direito de Família e Civil</title>
-<meta name="description" content="Sandra de Oliveira Costa, advogada em Caetité, Bahia (OAB/BA 76.193). Atuação em Direito de Família e Direito Civil, com atendimento presencial e consultoria jurídica online.">
-<meta property="og:title" content="Sandra de Oliveira Costa | Advocacia em Caetité/BA">
-<meta property="og:description" content="Orientação jurídica com seriedade, ética e compromisso. Direito de Família e Direito Civil, atendimento presencial em Caetité/BA e online.">
+<title>Sandra de Oliveira Costa | Advocacia em Caetité/BA, Família e Civil</title>
+<meta name="description" content="Sandra de Oliveira Costa, advogada em Caetité, Bahia (OAB/BA 76.193). Orientação jurídica em Direito de Família e Direito Civil, com atendimento presencial e online.">
+<meta property="og:title" content="Sandra de Oliveira Costa | Advocacia">
+<meta property="og:description" content="Orientação jurídica com ética, seriedade e compromisso. Atendimento em Caetité/BA e online.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="foto-sandra.png">
+<meta property="og:url" content="https://pegezaau.github.io/sandra-costa-advocacia/">
+<meta property="og:image" content="https://pegezaau.github.io/sandra-costa-advocacia/foto-sandra.png">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Attorney","name":"Sandra de Oliveira Costa","telephone":"+55-77-99110-8793","address":{"@type":"PostalAddress","addressLocality":"Caetité","addressRegion":"BA","addressCountry":"BR"},"areaServed":"Caetité, Bahia","knowsAbout":["Direito de Família","Direito Civil"]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<!-- Fotografia arquitetônica do hero: Pexels (foto 9528882), licença livre. -->
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- Fotografia arquitetônica: Pexels 9528882, licença livre. Projeto novo, novembro de 2026. -->
 <style>
 :root{
-  --marinho:#101C2C; --marinho-2:#0B141F;
-  --dourado:#B49A68; --dourado-texto:#8A6D3B;
+  --marinho:#101C2C; --marinho-2:#0A141F;
+  --champ:#B49A68; --champ-txt:#8A6D3B;
   --marfim:#F8F6F1; --branco:#FFFFFF;
-  --cinza:#626872; --texto:#33373D; --texto-suave:#4A4F57;
-  --linha:#E3DED2; --linha-escura:rgba(180,154,104,.4);
+  --grafite:#343A40; --texto:#3D434B; --suave:#5C636C;
+  --linha:#E4DFD3; --linha-champ:rgba(180,154,104,.45);
 }
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:96px}
-body{font-family:'Inter',sans-serif;background:var(--marfim);color:var(--texto);line-height:1.7;font-size:16px;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{font-family:'Manrope',sans-serif;background:var(--marfim);color:var(--texto);line-height:1.7;font-size:16px;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 a{text-decoration:none;color:inherit}
-.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-h1,h2,h3,.serif{font-family:'Playfair Display',serif;font-weight:500;color:var(--marinho)}
-section{padding:104px 0}
-.eyebrow{display:flex;align-items:center;gap:14px;font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:var(--dourado-texto);font-weight:600}
-.eyebrow::before{content:"";width:36px;height:1px;background:var(--dourado)}
-.sec-head{max-width:660px;margin-bottom:58px}
-.sec-head h2{font-size:clamp(1.9rem,3.4vw,2.55rem);line-height:1.22;margin-top:16px}
-.sec-head p{color:var(--cinza);margin-top:14px;font-size:1rem}
-.sec-head .divisor{width:56px;height:1px;background:var(--dourado);margin-top:24px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',serif;font-weight:500;color:var(--marinho)}
+section{padding:110px 0}
+.kicker{display:flex;align-items:center;gap:14px;font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;color:var(--champ-txt);font-weight:700}
+.kicker::after{content:"";width:44px;height:1px;background:var(--champ)}
+.sec-titulo{font-size:clamp(2.1rem,3.6vw,2.9rem);line-height:1.15;margin-top:18px}
+.sec-sub{color:var(--suave);margin-top:14px;font-size:1rem;max-width:36rem}
 
-/* HEADER */
-header.site{position:fixed;top:0;left:0;right:0;z-index:60;background:rgba(248,246,241,.97);border-bottom:1px solid var(--linha);transition:box-shadow .3s}
-header.site.sombra{box-shadow:0 10px 30px rgba(16,28,44,.06)}
-.header-in{display:flex;align-items:center;gap:26px;height:78px}
-.marca{display:flex;align-items:center;gap:14px;flex-shrink:0}
-.monograma{width:45px;height:45px;border:1px solid var(--dourado);display:grid;place-items:center;font-family:'Playfair Display',serif;font-size:1.02rem;letter-spacing:.06em;color:var(--marinho);box-shadow:inset 0 0 0 3px var(--marfim),inset 0 0 0 4px rgba(180,154,104,.55)}
-.marca .nome{font-family:'Playfair Display',serif;font-size:1.13rem;line-height:1.15;color:var(--marinho)}
-.marca .sub{font-size:.6rem;letter-spacing:.24em;text-transform:uppercase;color:var(--cinza);margin-top:3px}
-nav.menu{margin-left:auto;display:flex;align-items:center;gap:32px}
-nav.menu a{font-size:.87rem;color:var(--texto-suave);padding:6px 0;border-bottom:1px solid transparent;transition:.25s}
-nav.menu a:hover{color:var(--marinho);border-bottom-color:var(--dourado)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 27px;font-size:.9rem;font-weight:500;letter-spacing:.01em;border:1px solid var(--marinho);transition:.25s;cursor:pointer;background:transparent;color:var(--marinho)}
-.btn-primario{background:var(--marinho);color:#fff}
-.btn-primario:hover{background:#1B2D47}
-.btn-secundario{border-color:rgba(16,28,44,.35)}
-.btn-secundario:hover{border-color:var(--dourado);color:var(--marinho)}
-.btn-topo{padding:9px 18px;font-size:.84rem}
-.menu-btn{display:none;margin-left:auto;background:none;border:1px solid var(--linha);width:44px;height:44px;cursor:pointer;place-items:center}
+/* FAIXA SUPERIOR */
+.topbar{background:var(--marinho);color:#C8Cdd5;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase}
+.topbar .wrap{display:flex;justify-content:space-between;gap:20px;padding-top:10px;padding-bottom:10px}
+.topbar .dir{color:var(--champ)}
+
+/* CABEÇALHO */
+header.site{position:sticky;top:0;z-index:60;background:rgba(248,246,241,.98);border-bottom:1px solid var(--linha)}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:82px}
+.marca{display:flex;align-items:center;gap:15px}
+.marca .mono{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:600;color:var(--marinho);border:1px solid var(--champ);padding:5px 11px 7px;letter-spacing:.08em;line-height:1}
+.marca .m-nome{font-size:.82rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--marinho);line-height:1.35}
+.marca .m-sub{font-size:.62rem;letter-spacing:.34em;text-transform:uppercase;color:var(--champ-txt);font-weight:700}
+nav.menu{display:flex;gap:34px}
+nav.menu a{font-size:.85rem;font-weight:500;color:var(--texto);padding:6px 0;position:relative}
+nav.menu a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--champ);transition:width .3s}
+nav.menu a:hover{color:var(--marinho)}
+nav.menu a:hover::after{width:100%}
+.btn-contato{border:1px solid var(--marinho);color:var(--marinho);font-size:.82rem;font-weight:600;padding:10px 20px;transition:.25s;white-space:nowrap}
+.btn-contato:hover{background:var(--marinho);color:#fff}
+.menu-btn{display:none;background:none;border:1px solid var(--linha);width:44px;height:44px;cursor:pointer;place-items:center}
 .menu-btn svg{width:20px;height:20px;color:var(--marinho)}
 
 /* HERO */
-.hero{padding:172px 0 100px}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:68px;align-items:center}
-.hero h1{font-size:clamp(2.35rem,4.6vw,3.45rem);line-height:1.17;margin-top:20px}
-.hero .sub{font-size:1.07rem;color:var(--texto-suave);max-width:33rem;margin:24px 0 32px;line-height:1.75}
-.acoes{display:flex;gap:14px;flex-wrap:wrap}
-.hero .oab{margin-top:38px;padding-top:18px;border-top:1px solid var(--linha);max-width:430px;font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;color:var(--cinza)}
-.hero-foto{position:relative;z-index:0}
-.hero-foto img{position:relative;z-index:1;width:100%;height:auto;border:1px solid var(--dourado)}
-.hero-foto::after{content:"";position:absolute;inset:0;transform:translate(16px,16px);border:1px solid rgba(180,154,104,.55);z-index:0}
+.hero{padding:88px 0 100px;background:var(--marfim)}
+.hero-grid{display:grid;grid-template-columns:55fr 45fr;gap:70px;align-items:center}
+.hero .ident{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--champ-txt);font-weight:700}
+.hero h1{font-size:clamp(2.7rem,5.2vw,4.1rem);line-height:1.08;margin:26px 0 0;font-weight:500}
+.hero h1 em{font-style:italic;color:var(--champ-txt)}
+.hero .sub{margin-top:26px;font-size:1.06rem;color:var(--suave);line-height:1.8;max-width:32rem}
+.hero .acoes{margin-top:38px;display:flex;align-items:center;gap:34px;flex-wrap:wrap}
+.btn-principal{display:inline-block;background:var(--marinho);color:#fff;font-size:.9rem;font-weight:600;padding:15px 32px;transition:.25s}
+.btn-principal:hover{background:#1B2D47}
+.link-secundario{font-size:.9rem;font-weight:600;color:var(--marinho);border-bottom:1px solid var(--champ);padding-bottom:3px;transition:.25s}
+.link-secundario:hover{color:var(--champ-txt)}
+.hero .oab{margin-top:44px;display:flex;align-items:center;gap:16px;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--suave)}
+.hero .oab::before{content:"";width:44px;height:1px;background:var(--champ)}
+.hero-painel{background:var(--marinho);padding:26px;position:relative}
+.hero-painel img{width:100%;height:auto;border:1px solid var(--linha-champ)}
+.hero-painel .legenda{display:flex;justify-content:space-between;gap:16px;margin-top:20px;font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:#B9BFC9}
+.hero-painel .legenda .dourado{color:var(--champ)}
+
+/* FAIXA INSTITUCIONAL */
+.faixa{background:var(--branco);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);padding:30px 0}
+.faixa .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.faixa span{font-family:'Cormorant Garamond',serif;font-size:1.18rem;color:var(--marinho);white-space:nowrap}
+.faixa i{width:1px;height:22px;background:var(--champ);opacity:.6}
 
 /* ÁREAS */
 .areas{background:var(--branco)}
-.areas-grid{display:grid;grid-template-columns:repeat(3,1fr)}
-.area{padding:10px 36px;border-left:1px solid var(--linha)}
-.area:first-child{border-left:none;padding-left:0}
-.area svg{width:36px;height:36px;color:var(--dourado)}
-.area h3{font-size:1.32rem;margin:20px 0 10px}
-.area p{font-size:.95rem;color:var(--cinza);line-height:1.78}
+.area-linha{display:grid;grid-template-columns:120px 1fr 1.15fr;gap:30px;align-items:baseline;padding:38px 6px;border-top:1px solid var(--linha);transition:background .3s}
+.area-linha:last-child{border-bottom:1px solid var(--linha)}
+.area-linha:hover{background:var(--marfim)}
+.area-linha .num{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.7rem;color:var(--champ-txt)}
+.area-linha h3{font-size:1.75rem;line-height:1.2}
+.area-linha p{color:var(--suave);font-size:.96rem;line-height:1.78}
 
 /* SOBRE */
-.sobre-grid{display:grid;grid-template-columns:340px 1fr;gap:76px;align-items:start}
-.sobre-foto{text-align:center}
-.sobre-foto img{width:272px;height:272px;border-radius:50%;border:1px solid var(--dourado);box-shadow:0 0 0 10px var(--marfim),0 0 0 11px rgba(180,154,104,.6);margin:0 auto}
-.sobre-foto figcaption{margin-top:24px;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cinza)}
-.sobre-texto h2{font-size:clamp(1.9rem,3.4vw,2.55rem);line-height:1.22;margin:16px 0 22px}
-.sobre-texto p{color:#3C4148;line-height:1.82;margin-bottom:16px;max-width:38rem}
-.assinatura{margin-top:30px}
-.assinatura .nome-ass{font-family:'Playfair Display',serif;font-style:italic;font-size:1.45rem;color:var(--marinho)}
-.assinatura .cargo-ass{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cinza);margin-top:4px}
-.dados-lista{margin-top:32px;border-top:1px solid var(--linha);max-width:38rem}
-.dados-lista .linha-dado{display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px solid var(--linha)}
-.dados-lista .rotulo{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--cinza);padding-top:3px}
-.dados-lista .valor{font-size:.94rem;color:var(--marinho);font-weight:500;text-align:right}
+.sobre-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:80px;align-items:center}
+.sobre-txt p{color:var(--texto);line-height:1.85;margin-top:18px;max-width:36rem}
+.ficha{margin-top:34px;border-top:1px solid var(--linha)}
+.ficha .f-linha{display:flex;justify-content:space-between;gap:24px;padding:12px 0;border-bottom:1px solid var(--linha)}
+.ficha .f-rotulo{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--suave);font-weight:700;padding-top:3px}
+.ficha .f-valor{font-size:.95rem;color:var(--marinho);font-weight:600;text-align:right}
+.sobre-foto{display:flex;justify-content:center}
+.foto-moldura{border:1px solid var(--champ);padding:13px;width:284px;background:var(--branco)}
+.foto-moldura img{width:100%;height:auto}
+.foto-moldura figcaption{margin-top:12px;text-align:center;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--suave)}
 
 /* PRINCÍPIOS */
-.principios{background:var(--marinho);color:#E9E6DE}
-.principios .eyebrow{color:var(--dourado)}
-.principios h2{color:#fff;font-size:clamp(1.9rem,3.4vw,2.55rem);line-height:1.22;margin-top:16px}
-.principios-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:42px;margin-top:58px}
-.principio{border-top:1px solid var(--linha-escura);padding-top:24px}
-.principio .num{font-family:'Playfair Display',serif;font-style:italic;color:var(--dourado);font-size:1.05rem}
-.principio h3{color:#fff;font-size:1.16rem;margin:12px 0 8px}
-.principio p{font-size:.9rem;color:#B7BCC5;line-height:1.72}
+.principios{background:var(--marinho);color:#D8DBE0}
+.principios .kicker{color:var(--champ)}
+.principios h2{color:#fff}
+.princ-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:70px}
+.princ-intro p{color:#AEB4BE;margin-top:18px;line-height:1.8;font-size:.97rem;max-width:22rem}
+.princ-itens{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.princ-item{border-top:1px solid rgba(180,154,104,.35);padding:24px 0 26px}
+.princ-item .romano{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--champ);font-size:1.05rem}
+.princ-item h3{color:#fff;font-size:1.35rem;margin:8px 0 6px}
+.princ-item p{font-size:.9rem;color:#AEB4BE;line-height:1.7}
 
 /* ATENDIMENTO */
 .atendimento{background:var(--branco)}
-.atend-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-.atend-card{border:1px solid var(--linha);padding:38px}
-.atend-card svg{width:34px;height:34px;color:var(--dourado)}
-.atend-card h3{font-size:1.3rem;margin:18px 0 10px}
-.atend-card p{font-size:.95rem;color:var(--cinza);line-height:1.78}
-.atend-nota{margin-top:38px;max-width:780px;border-left:2px solid var(--dourado);padding-left:20px;color:var(--texto-suave);font-size:.98rem;line-height:1.8}
-.atend-nota a{color:var(--marinho);font-weight:600;border-bottom:1px solid var(--dourado)}
+.atend-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.atend-bloco{border-top:2px solid var(--champ);padding-top:26px}
+.atend-bloco h3{font-size:1.6rem;margin-bottom:10px}
+.atend-bloco p{color:var(--suave);font-size:.96rem;line-height:1.8}
+.passos{margin-top:64px;display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.passo{border-top:1px solid var(--linha);padding-top:20px}
+.passo .p-num{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--champ-txt);font-size:1.2rem}
+.passo h4{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:1.2rem;color:var(--marinho);margin:6px 0 4px}
+.passo p{font-size:.9rem;color:var(--suave);line-height:1.7}
 
 /* FAQ */
-.faq-lista{max-width:860px}
+.faq-lista{max-width:880px}
 .faq-item{border-bottom:1px solid var(--linha)}
 .faq-item:first-child{border-top:1px solid var(--linha)}
-.faq-q{width:100%;background:none;border:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;text-align:left;padding:23px 4px;font-family:'Inter',sans-serif;font-size:1rem;font-weight:500;color:var(--marinho)}
-.faq-q .mais{font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--dourado-texto);line-height:1;transition:transform .3s;flex-shrink:0}
+.faq-q{width:100%;background:none;border:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;text-align:left;padding:24px 2px;font-family:'Manrope',sans-serif;font-size:.99rem;font-weight:600;color:var(--marinho)}
+.faq-q .mais{font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:var(--champ-txt);line-height:1;transition:transform .3s;flex-shrink:0}
 .faq-item.aberto .mais{transform:rotate(45deg)}
 .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
-.faq-a p{padding:0 4px 24px;color:var(--cinza);font-size:.95rem;line-height:1.78;max-width:760px}
+.faq-a p{padding:0 2px 26px;color:var(--suave);font-size:.95rem;line-height:1.8;max-width:780px}
 
 /* CONTATO */
 .contato{background:var(--branco)}
-.contato-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:76px;align-items:start}
-.contato-dados{margin-top:8px}
-.dado{display:flex;gap:16px;padding:15px 0;border-bottom:1px solid var(--linha);align-items:flex-start}
+.contato-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:80px;align-items:start}
+.dado{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--linha);align-items:flex-start}
 .dado:first-child{border-top:1px solid var(--linha)}
-.dado svg{width:21px;height:21px;color:var(--dourado-texto);flex-shrink:0;margin-top:3px}
-.dado .d-rotulo{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--cinza)}
-.dado .d-valor{font-size:.98rem;color:var(--marinho);font-weight:500}
-.dado a.d-valor:hover{color:var(--dourado-texto)}
+.dado svg{width:21px;height:21px;color:var(--champ-txt);flex-shrink:0;margin-top:3px}
+.dado .d-rotulo{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--suave);font-weight:700}
+.dado .d-valor{font-size:.98rem;color:var(--marinho);font-weight:600}
+.dado a.d-valor:hover{color:var(--champ-txt)}
 form .campo{margin-bottom:20px}
-form label{display:block;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cinza);margin-bottom:8px;font-weight:500}
+form label{display:block;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--suave);margin-bottom:8px;font-weight:700}
 form input,form select,form textarea{width:100%;padding:13px 14px;border:1px solid #D8D2C4;background:#fff;font:inherit;font-size:.95rem;color:var(--texto);border-radius:0;appearance:none}
-form input:focus,form select:focus,form textarea:focus{outline:none;border-color:var(--dourado);box-shadow:0 0 0 3px rgba(180,154,104,.15)}
+form input:focus,form select:focus,form textarea:focus{outline:none;border-color:var(--champ);box-shadow:0 0 0 3px rgba(180,154,104,.15)}
 form .erro{border-color:#B3261E}
-.form-nota{font-size:.82rem;color:var(--cinza);margin-top:16px;line-height:1.65}
+.form-aviso{font-size:.84rem;color:var(--suave);margin-top:16px;line-height:1.7;border-left:2px solid var(--champ);padding-left:14px}
 
 /* PRIVACIDADE */
-.privacidade{padding:60px 0}
-.privacidade h3{font-size:1.25rem;margin-bottom:10px}
-.privacidade p{font-size:.9rem;color:var(--cinza);max-width:840px;line-height:1.78}
+.privacidade{padding:58px 0}
+.privacidade h3{font-size:1.4rem;margin-bottom:10px}
+.privacidade p{font-size:.9rem;color:var(--suave);max-width:860px;line-height:1.8}
 
 /* RODAPÉ */
-footer{background:var(--marinho);color:#C9CDD4;padding:74px 0 0}
-.foot-grid{display:grid;grid-template-columns:1.2fr .8fr 1fr;gap:52px;padding-bottom:54px}
-.foot-marca{display:flex;align-items:center;gap:14px;margin-bottom:16px}
-.foot-marca .monograma{color:#fff;box-shadow:inset 0 0 0 3px var(--marinho),inset 0 0 0 4px rgba(180,154,104,.55)}
-.foot-marca .nome{font-family:'Playfair Display',serif;font-size:1.2rem;color:#fff;line-height:1.2}
-footer p{font-size:.9rem;line-height:1.75;color:#AEB4BE}
-footer h4{font-family:'Inter',sans-serif;font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--dourado);margin-bottom:18px;font-weight:600}
+footer{background:var(--marinho);color:#C9CDD4;padding:76px 0 0}
+.foot-grid{display:grid;grid-template-columns:1.25fr .75fr 1fr;gap:54px;padding-bottom:56px}
+.foot-marca{display:flex;align-items:center;gap:15px;margin-bottom:18px}
+.foot-marca .mono{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:600;color:#fff;border:1px solid var(--champ);padding:5px 11px 7px;line-height:1}
+.foot-marca .f-nome{font-family:'Cormorant Garamond',serif;font-size:1.35rem;color:#fff;line-height:1.2}
+footer p{font-size:.9rem;line-height:1.78;color:#AEB4BE;max-width:22rem}
+footer h4{font-family:'Manrope',sans-serif;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--champ);margin-bottom:18px;font-weight:700}
 footer ul{list-style:none}
-footer ul li{margin-bottom:10px}
-footer ul a{font-size:.92rem;color:#C9CDD4;transition:.25s}
-footer ul a:hover{color:var(--dourado)}
+footer ul li{margin-bottom:10px;font-size:.92rem}
+footer ul a{color:#C9CDD4;transition:.25s}
+footer ul a:hover{color:var(--champ)}
 .foot-base{border-top:1px solid rgba(255,255,255,.12);padding:22px 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.8rem;color:#8E949E}
 .foot-base a{color:#C9CDD4}
-.foot-base a:hover{color:var(--dourado)}
+.foot-base a:hover{color:var(--champ)}
 
 /* WHATSAPP FLUTUANTE */
-.wa-float{position:fixed;right:22px;bottom:22px;width:50px;height:50px;border-radius:50%;background:#1DA851;display:grid;place-items:center;box-shadow:0 8px 20px rgba(16,28,44,.22);z-index:55;transition:.25s}
+.wa-float{position:fixed;right:22px;bottom:22px;width:48px;height:48px;border-radius:50%;background:#1DA851;display:grid;place-items:center;box-shadow:0 8px 20px rgba(16,28,44,.2);z-index:55;transition:.25s}
 .wa-float:hover{transform:translateY(-2px)}
-.wa-float svg{width:25px;height:25px;color:#fff}
+.wa-float svg{width:24px;height:24px;color:#fff}
 
-/* ANIMAÇÃO DISCRETA */
-.revelar{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+/* ANIMAÇÕES */
+.revelar{opacity:0;transform:translateY(16px);transition:opacity .8s ease,transform .8s ease}
 .revelar.visivel{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -177,107 +193,131 @@ footer ul a:hover{color:var(--dourado)}
 
 /* RESPONSIVO */
 @media (max-width:1024px){
-  .principios-grid{grid-template-columns:1fr 1fr}
   .hero-grid{gap:44px}
   .sobre-grid{gap:48px}
+  .princ-grid{grid-template-columns:1fr;gap:44px}
   .contato-grid{gap:48px}
 }
 @media (max-width:900px){
-  section{padding:76px 0}
+  section{padding:78px 0}
+  .topbar .esq{display:none}
+  .topbar .wrap{justify-content:center}
   .menu-btn{display:grid}
-  nav.menu{position:absolute;top:78px;left:0;right:0;background:var(--marfim);flex-direction:column;align-items:stretch;gap:0;padding:10px 24px 18px;border-bottom:1px solid var(--linha);display:none}
+  nav.menu{position:absolute;top:100%;left:0;right:0;background:var(--marfim);flex-direction:column;gap:0;padding:8px 28px 18px;border-bottom:1px solid var(--linha);display:none}
+  header.site{position:sticky}
+  .cabecalho-rel{position:relative}
   nav.menu.aberto{display:flex}
   nav.menu a{padding:13px 0;border-bottom:1px solid var(--linha)}
-  nav.menu .btn-topo{margin-top:14px;justify-content:center}
-  .hero{padding:138px 0 76px}
+  .btn-contato{display:none}
+  .hero{padding:56px 0 70px}
   .hero-grid{grid-template-columns:1fr}
-  .hero-foto{max-width:520px}
-  .areas-grid{grid-template-columns:1fr}
-  .area{border-left:none;border-top:1px solid var(--linha);padding:28px 0}
-  .area:first-child{border-top:none;padding-top:10px}
+  .hero-painel{max-width:520px}
+  .area-linha{grid-template-columns:64px 1fr;gap:16px}
+  .area-linha p{grid-column:2}
   .sobre-grid{grid-template-columns:1fr}
-  .sobre-foto img{width:min(264px,72vw);height:auto;aspect-ratio:1}
-  .atend-grid{grid-template-columns:1fr}
+  .foto-moldura{width:220px;margin:0 auto}
+  .atend-grid{grid-template-columns:1fr;gap:36px}
+  .passos{grid-template-columns:1fr;gap:24px}
+  .princ-itens{grid-template-columns:1fr}
   .contato-grid{grid-template-columns:1fr}
   .foot-grid{grid-template-columns:1fr;gap:36px}
+  .faixa .wrap{justify-content:center;gap:10px 18px}
+  .faixa i{display:none}
 }
 @media (max-width:480px){
-  .marca .nome{font-size:1rem}
-  .monograma{width:40px;height:40px}
-  .acoes .btn{flex:1;justify-content:center}
-  .principios-grid{grid-template-columns:1fr}
+  .marca .m-nome{font-size:.74rem}
+  .hero .acoes{gap:20px}
+  .hero .acoes .btn-principal{width:100%;text-align:center}
   .foot-base{flex-direction:column;gap:6px}
 }
 </style>
 </head>
 <body>
 
-<header class="site" id="topo">
+<div class="topbar">
+  <div class="wrap">
+    <span class="esq">Caetité · Bahia</span>
+    <span class="dir">OAB/BA 76.193 · Atendimento presencial e online</span>
+  </div>
+</div>
+
+<header class="site">
   <div class="wrap header-in">
-    <a class="marca" href="#inicio" aria-label="Sandra de Oliveira Costa, Advocacia">
-      <span class="monograma">SC</span>
+    <a class="marca" href="#inicio" aria-label="Sandra de Oliveira Costa Advocacia">
+      <span class="mono">SC</span>
       <span>
-        <span class="nome">Sandra de Oliveira Costa</span>
-        <span class="sub" style="display:block">Advogada · OAB/BA 76.193</span>
+        <span class="m-nome">Sandra de Oliveira Costa</span><br>
+        <span class="m-sub">Advocacia</span>
       </span>
     </a>
-    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menuPrincipal">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/></svg>
-    </button>
     <nav class="menu" id="menuPrincipal" aria-label="Navegação principal">
       <a href="#inicio">Início</a>
       <a href="#sobre">Sobre</a>
       <a href="#areas">Áreas de atuação</a>
       <a href="#atendimento">Atendimento</a>
       <a href="#contato">Contato</a>
-      <a class="btn btn-topo" href="#contato">Entre em contato</a>
     </nav>
+    <a class="btn-contato" href="#contato">Entre em contato</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menuPrincipal">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/></svg>
+    </button>
   </div>
 </header>
 
 <main>
-<!-- HERO -->
-<section class="hero" id="inicio" style="padding-bottom:100px">
+<!-- PRIMEIRA DOBRA -->
+<section class="hero" id="inicio">
   <div class="wrap hero-grid">
     <div class="revelar">
-      <div class="eyebrow">Sandra de Oliveira Costa | Advocacia</div>
-      <h1>Orientação jurídica com ética, seriedade e compromisso.</h1>
-      <p class="sub">Atuação em Direito de Família e Direito Civil, com atendimento individualizado em Caetité, Bahia, e também na modalidade online.</p>
+      <p class="ident">Sandra de Oliveira Costa — Advocacia</p>
+      <h1>Orientação jurídica com <em>ética</em>, seriedade e compromisso.</h1>
+      <p class="sub">Atendimento jurídico individualizado, com atenção às particularidades de cada caso e compromisso com a ética profissional.</p>
       <div class="acoes">
-        <a class="btn btn-primario" href="#contato">Entre em contato</a>
-        <a class="btn btn-secundario" href="#areas">Conheça as áreas de atuação</a>
+        <a class="btn-principal" href="#contato">Entre em contato</a>
+        <a class="link-secundario" href="#areas">Conheça as áreas de atuação</a>
       </div>
-      <p class="oab">OAB/BA 76.193 · Caetité, Bahia</p>
+      <p class="oab">OAB/BA 76.193</p>
     </div>
-    <figure class="hero-foto revelar">
+    <figure class="hero-painel revelar">
       <img src="hero-arquitetura.jpg" alt="Colunas clássicas de mármore em arquitetura neoclássica" width="1005" height="1256">
+      <figcaption class="legenda"><span>Caetité, Bahia</span><span class="dourado">Direito de Família e Civil</span></figcaption>
     </figure>
   </div>
 </section>
 
+<!-- FAIXA INSTITUCIONAL -->
+<div class="faixa" aria-label="Valores institucionais">
+  <div class="wrap">
+    <span>Ética profissional</span><i></i>
+    <span>Atendimento individualizado</span><i></i>
+    <span>Sigilo profissional</span><i></i>
+    <span>Orientação jurídica</span>
+  </div>
+</div>
+
 <!-- ÁREAS DE ATUAÇÃO -->
 <section class="areas" id="areas">
   <div class="wrap">
-    <div class="sec-head revelar">
-      <div class="eyebrow">Áreas de atuação</div>
-      <h2>Áreas de atuação jurídica</h2>
-      <div class="divisor"></div>
+    <div class="revelar">
+      <div class="kicker">Áreas de atuação</div>
+      <h2 class="sec-titulo">Atuação jurídica</h2>
+      <p class="sec-sub">Orientação profissional para diferentes necessidades jurídicas.</p>
     </div>
-    <div class="areas-grid">
-      <article class="area revelar">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5M16 5.5a3.2 3.2 0 1 1 0 6.4M17.5 15.3c1.7.6 2.7 2.1 3 4.2" stroke-linecap="round"/></svg>
+    <div style="margin-top:56px">
+      <article class="area-linha revelar">
+        <span class="num">01</span>
         <h3>Direito de Família</h3>
-        <p>Orientação jurídica em questões familiares, com atenção às particularidades de cada caso e respeito às relações pessoais.</p>
+        <p>Orientação jurídica em questões familiares, conduzida com atenção às particularidades de cada caso e respeito às relações pessoais envolvidas.</p>
       </article>
-      <article class="area revelar">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 3v3M5 21h14M12 6l-5.5 1.5L12 9l5.5-1.5L12 6zM6.5 7.5L3 14a3.6 3.6 0 0 0 7 0L6.5 7.5zM17.5 7.5L14 14a3.6 3.6 0 0 0 7 0l-3.5-6.5zM9 21h6" stroke-linejoin="round"/></svg>
+      <article class="area-linha revelar">
+        <span class="num">02</span>
         <h3>Direito Civil</h3>
-        <p>Assessoria e orientação em questões relacionadas aos direitos e às obrigações civis.</p>
+        <p>Assessoria e orientação em questões relacionadas aos direitos e às obrigações civis, com análise individual de cada situação apresentada.</p>
       </article>
-      <article class="area revelar">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3" y="4.5" width="18" height="12" rx="1.5"/><path d="M9.5 20.5h5M12 16.5v4" stroke-linecap="round"/><path d="M7.5 9.2l2.2 2.2 3.8-3.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(1.8,1.2) scale(0.85)"/></svg>
+      <article class="area-linha revelar">
+        <span class="num">03</span>
         <h3>Consultoria Jurídica Online</h3>
-        <p>Atendimento jurídico remoto, proporcionando praticidade e acesso à orientação profissional.</p>
+        <p>Atendimento jurídico remoto, que proporciona praticidade e acesso à orientação profissional sem a necessidade de deslocamento.</p>
       </article>
     </div>
   </div>
@@ -286,53 +326,53 @@ footer ul a:hover{color:var(--dourado)}
 <!-- SOBRE -->
 <section id="sobre">
   <div class="wrap sobre-grid">
-    <figure class="sobre-foto revelar">
-      <img src="foto-sandra.png" alt="Sandra de Oliveira Costa, advogada em Caetité/BA" width="272" height="272">
-      <figcaption>Sandra de Oliveira Costa · OAB/BA 76.193</figcaption>
-    </figure>
-    <div class="sobre-texto revelar">
-      <div class="eyebrow">Sobre a advogada</div>
-      <h2>Conheça Sandra de Oliveira Costa</h2>
+    <div class="sobre-txt revelar">
+      <div class="kicker">Sobre a advogada</div>
+      <h2 class="sec-titulo">Conheça Sandra de Oliveira Costa</h2>
       <p>Sandra de Oliveira Costa é advogada inscrita na OAB/BA sob o número 76.193, com atuação em Direito de Família e Direito Civil.</p>
-      <p>Seu trabalho é pautado pela ética profissional, pelo atendimento individualizado e pela atenção às particularidades de cada questão jurídica, oferecendo orientação presencial e online.</p>
-      <div class="dados-lista">
-        <div class="linha-dado"><span class="rotulo">Áreas de atuação</span><span class="valor">Direito de Família e Direito Civil</span></div>
-        <div class="linha-dado"><span class="rotulo">Atendimento</span><span class="valor">Presencial e online</span></div>
-        <div class="linha-dado"><span class="rotulo">Localidade</span><span class="valor">Caetité, Bahia</span></div>
+      <p>Seu trabalho é pautado pela ética profissional, pelo atendimento individualizado e pela atenção às particularidades de cada questão jurídica, oferecendo orientação presencial, em Caetité, Bahia, e também na modalidade online.</p>
+      <div class="ficha">
+        <div class="f-linha"><span class="f-rotulo">Nome</span><span class="f-valor">Sandra de Oliveira Costa</span></div>
+        <div class="f-linha"><span class="f-rotulo">Inscrição</span><span class="f-valor">OAB/BA 76.193</span></div>
+        <div class="f-linha"><span class="f-rotulo">Áreas de atuação</span><span class="f-valor">Direito de Família e Direito Civil</span></div>
+        <div class="f-linha"><span class="f-rotulo">Atendimento</span><span class="f-valor">Presencial e online</span></div>
       </div>
-      <div class="assinatura">
-        <div class="nome-ass">Sandra de Oliveira Costa</div>
-        <div class="cargo-ass">Advogada · OAB/BA 76.193</div>
-      </div>
+    </div>
+    <div class="sobre-foto revelar">
+      <figure class="foto-moldura">
+        <img src="foto-sandra.png" alt="Sandra de Oliveira Costa, advogada em Caetité/BA" width="256" height="256">
+        <figcaption>Sandra de Oliveira Costa · OAB/BA 76.193</figcaption>
+      </figure>
     </div>
   </div>
 </section>
 
 <!-- PRINCÍPIOS -->
 <section class="principios">
-  <div class="wrap">
-    <div class="revelar">
-      <div class="eyebrow">Princípios</div>
-      <h2>Princípios profissionais</h2>
+  <div class="wrap princ-grid">
+    <div class="princ-intro revelar">
+      <div class="kicker">Princípios profissionais</div>
+      <h2 class="sec-titulo">Uma atuação pautada pela responsabilidade.</h2>
+      <p>Princípios que orientam a condução de cada atendimento, do primeiro contato à orientação final.</p>
     </div>
-    <div class="principios-grid">
-      <div class="principio revelar">
-        <div class="num">01</div>
-        <h3>Ética profissional</h3>
+    <div class="princ-itens">
+      <div class="princ-item revelar">
+        <div class="romano">I</div>
+        <h3>Ética e responsabilidade</h3>
         <p>Conduta pautada pelo Estatuto da Advocacia e pelo Código de Ética e Disciplina da OAB.</p>
       </div>
-      <div class="principio revelar">
-        <div class="num">02</div>
+      <div class="princ-item revelar">
+        <div class="romano">II</div>
         <h3>Sigilo e confidencialidade</h3>
         <p>As informações compartilhadas são tratadas sob sigilo profissional, desde o primeiro contato.</p>
       </div>
-      <div class="principio revelar">
-        <div class="num">03</div>
-        <h3>Atendimento individualizado</h3>
-        <p>Cada questão é analisada de forma individual, conforme as particularidades do caso apresentado.</p>
+      <div class="princ-item revelar">
+        <div class="romano">III</div>
+        <h3>Atendimento humanizado</h3>
+        <p>Escuta atenta e atendimento individualizado, com respeito à situação de cada pessoa.</p>
       </div>
-      <div class="principio revelar">
-        <div class="num">04</div>
+      <div class="princ-item revelar">
+        <div class="romano">IV</div>
         <h3>Clareza na orientação jurídica</h3>
         <p>Explicações objetivas sobre direitos, deveres e caminhos possíveis, em linguagem acessível.</p>
       </div>
@@ -343,57 +383,71 @@ footer ul a:hover{color:var(--dourado)}
 <!-- ATENDIMENTO -->
 <section class="atendimento" id="atendimento">
   <div class="wrap">
-    <div class="sec-head revelar">
-      <div class="eyebrow">Atendimento</div>
-      <h2>Modalidades de atendimento</h2>
-      <div class="divisor"></div>
+    <div class="revelar">
+      <div class="kicker">Atendimento</div>
+      <h2 class="sec-titulo">Modalidades de atendimento</h2>
+      <p class="sec-sub">Atendimento presencial e online, sempre mediante agendamento e com o mesmo sigilo profissional.</p>
     </div>
-    <div class="atend-grid">
-      <article class="atend-card revelar">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+    <div class="atend-grid" style="margin-top:56px">
+      <div class="atend-bloco revelar">
         <h3>Atendimento presencial</h3>
-        <p>Atendimento presencial em Caetité, Bahia, realizado mediante agendamento, em horário combinado com a profissional.</p>
-      </article>
-      <article class="atend-card revelar">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3" y="4.5" width="18" height="12" rx="1.5"/><path d="M9.5 20.5h5M12 16.5v4" stroke-linecap="round"/></svg>
+        <p>Realizado em Caetité, Bahia, em dia e horário previamente combinados. Indicado para quem prefere tratar da questão pessoalmente.</p>
+      </div>
+      <div class="atend-bloco revelar">
         <h3>Atendimento online</h3>
-        <p>Orientação jurídica remota, por meio digital, para quem não pode comparecer presencialmente, com a mesma atenção e o mesmo sigilo.</p>
-      </article>
+        <p>Realizado de forma remota, por meio digital, para quem não pode comparecer presencialmente. A orientação é prestada com a mesma atenção e o mesmo sigilo do atendimento presencial.</p>
+      </div>
     </div>
-    <p class="atend-nota revelar">Para solicitar informações ou um atendimento, utilize o <a href="#contato">formulário de contato</a> abaixo ou o botão de WhatsApp desta página, informando o assunto de forma breve. A partir do primeiro contato, são indicados os próximos passos e as informações necessárias para a análise da questão.</p>
+    <div class="passos">
+      <div class="passo revelar">
+        <div class="p-num">Primeiro</div>
+        <h4>Contato inicial</h4>
+        <p>Envie uma mensagem pelo formulário desta página ou pelo botão de WhatsApp, informando o assunto de forma breve.</p>
+      </div>
+      <div class="passo revelar">
+        <div class="p-num">Segundo</div>
+        <h4>Conversa inicial</h4>
+        <p>A questão é compreendida e são indicadas as informações e os documentos que serão necessários.</p>
+      </div>
+      <div class="passo revelar">
+        <div class="p-num">Terceiro</div>
+        <h4>Agendamento</h4>
+        <p>São combinados a modalidade, presencial ou online, o dia e o horário do atendimento.</p>
+      </div>
+    </div>
   </div>
 </section>
 
 <!-- FAQ -->
 <section id="faq">
   <div class="wrap">
-    <div class="sec-head revelar">
-      <div class="eyebrow">Perguntas frequentes</div>
-      <h2>Perguntas frequentes</h2>
-      <div class="divisor"></div>
+    <div class="revelar">
+      <div class="kicker">Perguntas frequentes</div>
+      <h2 class="sec-titulo">Perguntas frequentes</h2>
     </div>
-    <div class="faq-lista revelar">
+    <div class="faq-lista revelar" style="margin-top:48px">
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false">Como funciona o atendimento online?<span class="mais">+</span></button>
-        <div class="faq-a"><p>O atendimento online é realizado de forma remota, por meio digital, após o primeiro contato pelo WhatsApp ou pelo formulário deste site. A questão é apresentada, são indicados os documentos e as informações necessárias, e a orientação é prestada com o mesmo sigilo do atendimento presencial.</p></div>
+        <button class="faq-q" aria-expanded="false">Como solicitar um atendimento?<span class="mais">+</span></button>
+        <div class="faq-a"><p>Basta enviar uma mensagem pelo formulário de contato desta página ou pelo botão de WhatsApp, informando o assunto de forma breve. A partir do primeiro contato, são combinados a modalidade, presencial ou online, o dia e o horário do atendimento.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q" aria-expanded="false">Quais são as áreas de atuação?<span class="mais">+</span></button>
-        <div class="faq-a"><p>As áreas de atuação são o Direito de Família e o Direito Civil, além da consultoria jurídica online. Caso a questão apresentada não se enquadre nessas áreas, isso será informado com transparência no primeiro contato.</p></div>
+        <div class="faq-a"><p>As áreas de atuação são o Direito de Família e o Direito Civil, além da consultoria jurídica online. Se a questão apresentada não se enquadrar nessas áreas, isso será informado com transparência logo no primeiro contato.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false">Como solicitar um atendimento?<span class="mais">+</span></button>
-        <div class="faq-a"><p>Basta entrar em contato pelo WhatsApp (77) 99110-8793 ou preencher o formulário de contato abaixo. A partir daí, são combinados a modalidade (presencial ou online), o dia e o horário do atendimento.</p></div>
+        <button class="faq-q" aria-expanded="false">Como funciona o atendimento online?<span class="mais">+</span></button>
+        <div class="faq-a"><p>O atendimento online é realizado de forma remota, por meio digital, após o agendamento. A questão é apresentada, são indicados os documentos e as informações necessárias, e a orientação é prestada com o mesmo sigilo do atendimento presencial.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false">Como são informados os honorários?<span class="mais">+</span></button>
+        <button class="faq-q" aria-expanded="false">Quais informações são necessárias para o atendimento?<span class="mais">+</span></button>
+        <div class="faq-a"><p>No primeiro contato, basta uma descrição breve do assunto. Documentos e informações detalhadas são solicitados depois, de forma direcionada, e devem ser tratados diretamente durante o atendimento profissional, sob sigilo.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Como são definidos os honorários?<span class="mais">+</span></button>
         <div class="faq-a"><p>Os honorários são informados de forma clara e prévia, após a compreensão da questão apresentada e antes de qualquer contratação, em observância à tabela de honorários da OAB/BA.</p></div>
       </div>
-      <div class="faq-item">
-        <button class="faq-q" aria-expanded="false">É necessário comparecer presencialmente?<span class="mais">+</span></button>
-        <div class="faq-a"><p>Não necessariamente. Muitas orientações podem ser prestadas na modalidade online. Quando a presença for necessária para algum ato, isso será informado com antecedência.</p></div>
-      </div>
     </div>
+    <p style="margin-top:28px;font-size:.84rem;color:var(--suave);max-width:880px">As informações desta página têm caráter geral e informativo, e não substituem a orientação jurídica individual prestada em atendimento.</p>
   </div>
 </section>
 
@@ -401,10 +455,10 @@ footer ul a:hover{color:var(--dourado)}
 <section class="contato" id="contato">
   <div class="wrap contato-grid">
     <div class="revelar">
-      <div class="eyebrow">Contato</div>
-      <h2 style="font-size:clamp(1.9rem,3.4vw,2.55rem);line-height:1.22;margin:16px 0 14px">Entre em contato</h2>
-      <p style="color:var(--cinza);max-width:26rem">Para solicitar informações ou um atendimento, utilize os canais abaixo ou o formulário ao lado.</p>
-      <div class="contato-dados" style="margin-top:30px">
+      <div class="kicker">Contato</div>
+      <h2 class="sec-titulo">Entre em contato</h2>
+      <p class="sec-sub">Para solicitar informações ou um atendimento, utilize os canais abaixo ou o formulário ao lado.</p>
+      <div style="margin-top:30px">
         <div class="dado">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c.8-3.6 3.6-5.4 7-5.4s6.2 1.8 7 5.4" stroke-linecap="round"/></svg>
           <div><div class="d-rotulo">Advogada</div><div class="d-valor">Sandra de Oliveira Costa · OAB/BA 76.193</div></div>
@@ -433,7 +487,7 @@ footer ul a:hover{color:var(--dourado)}
         <input id="f-tel" type="tel" placeholder="(77) 9XXXX-XXXX" autocomplete="tel">
       </div>
       <div class="campo">
-        <label for="f-area">Área jurídica de interesse</label>
+        <label for="f-area">Área de interesse</label>
         <select id="f-area">
           <option>Direito de Família</option>
           <option>Direito Civil</option>
@@ -443,10 +497,10 @@ footer ul a:hover{color:var(--dourado)}
       </div>
       <div class="campo">
         <label for="f-msg">Mensagem (opcional)</label>
-        <textarea id="f-msg" rows="4" placeholder="Descreva brevemente o assunto. Não inclua informações sensíveis ou documentos nesta primeira mensagem."></textarea>
+        <textarea id="f-msg" rows="4" placeholder="Descreva brevemente o assunto."></textarea>
       </div>
-      <button class="btn btn-primario" type="submit">Enviar pelo WhatsApp</button>
-      <p class="form-nota">Ao enviar, você será direcionado ao WhatsApp da advogada, com a mensagem já organizada. Este site não armazena os dados preenchidos.</p>
+      <button class="btn-principal" type="submit" style="border:none;cursor:pointer;font-family:inherit">Enviar pelo WhatsApp</button>
+      <p class="form-aviso">Informações confidenciais e documentos devem ser tratados diretamente durante o atendimento profissional. Não os envie por este formulário. Ao enviar, você será direcionado ao WhatsApp da advogada, e este site não armazena os dados preenchidos.</p>
     </form>
   </div>
 </section>
@@ -455,7 +509,7 @@ footer ul a:hover{color:var(--dourado)}
 <section class="privacidade" id="privacidade">
   <div class="wrap">
     <h3>Política de privacidade</h3>
-    <p>Este site tem caráter exclusivamente informativo e institucional. Nenhum dado pessoal é coletado, armazenado ou compartilhado por este site. As informações preenchidas no formulário de contato são enviadas diretamente ao WhatsApp da advogada, por iniciativa do próprio visitante, e são utilizadas apenas para responder ao contato realizado. A navegação neste site não implica qualquer relação profissional, que somente se estabelece mediante contratação formal.</p>
+    <p>Este site tem caráter exclusivamente informativo e institucional. Nenhum dado pessoal é coletado, armazenado ou compartilhado por este site. As informações preenchidas no formulário de contato são enviadas diretamente ao WhatsApp da advogada, por iniciativa do próprio visitante, e utilizadas apenas para responder ao contato realizado. A navegação neste site não estabelece relação profissional, que somente se formaliza mediante contratação.</p>
   </div>
 </section>
 </main>
@@ -466,8 +520,8 @@ footer ul a:hover{color:var(--dourado)}
     <div class="foot-grid">
       <div>
         <div class="foot-marca">
-          <span class="monograma">SC</span>
-          <span class="nome">Sandra de Oliveira Costa</span>
+          <span class="mono">SC</span>
+          <span class="f-nome">Sandra de Oliveira Costa</span>
         </div>
         <p>Advocacia em Direito de Família e Direito Civil, com atendimento presencial em Caetité, Bahia, e na modalidade online.</p>
       </div>
@@ -503,7 +557,6 @@ footer ul a:hover{color:var(--dourado)}
 </a>
 
 <script>
-// Menu mobile
 var menuBtn=document.getElementById('menuBtn'), menu=document.getElementById('menuPrincipal');
 menuBtn.addEventListener('click',function(){
   var aberto=menu.classList.toggle('aberto');
@@ -512,12 +565,6 @@ menuBtn.addEventListener('click',function(){
 menu.querySelectorAll('a').forEach(function(a){
   a.addEventListener('click',function(){menu.classList.remove('aberto');menuBtn.setAttribute('aria-expanded','false');});
 });
-// Sombra do cabeçalho ao rolar
-var header=document.querySelector('header.site');
-window.addEventListener('scroll',function(){
-  header.classList.toggle('sombra',window.scrollY>8);
-},{passive:true});
-// FAQ
 document.querySelectorAll('.faq-q').forEach(function(btn){
   btn.addEventListener('click',function(){
     var item=btn.parentElement, ans=item.querySelector('.faq-a'), aberto=item.classList.contains('aberto');
@@ -528,7 +575,6 @@ document.querySelectorAll('.faq-q').forEach(function(btn){
     if(!aberto){ item.classList.add('aberto'); ans.style.maxHeight=ans.scrollHeight+'px'; btn.setAttribute('aria-expanded','true'); }
   });
 });
-// Formulário para o WhatsApp
 document.getElementById('formContato').addEventListener('submit',function(e){
   e.preventDefault();
   var nome=document.getElementById('f-nome'), tel=document.getElementById('f-tel'),
@@ -540,12 +586,11 @@ document.getElementById('formContato').addEventListener('submit',function(e){
   var texto='Olá, Dra. Sandra. Solicito um atendimento pelo site.\n\nNome: '+nome.value.trim()+'\nTelefone: '+tel.value.trim()+'\nÁrea de interesse: '+area+(msg?'\nMensagem: '+msg:'');
   window.open('https://wa.me/5577991108793?text='+encodeURIComponent(texto),'_blank');
 });
-// Revelação discreta ao rolar
 var revelar=document.querySelectorAll('.revelar');
 if('IntersectionObserver' in window){
   var obs=new IntersectionObserver(function(entradas){
     entradas.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('visivel'); obs.unobserve(en.target); } });
-  },{threshold:.12});
+  },{threshold:.1});
   revelar.forEach(function(el){ obs.observe(el); });
 }else{
   revelar.forEach(function(el){ el.classList.add('visivel'); });
